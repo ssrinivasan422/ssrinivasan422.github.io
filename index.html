@@ -9,43 +9,56 @@
 
     <style>
         body {
-            background-color: #f4efe7;
-            color: #283d36;
-            font-family: Arial, sans-serif;
+            background-color: #eae7f1;
+            color: #303044;
+            font-family: Verdana, sans-serif;
             max-width: 1000px;
             margin: auto;
             padding: 20px;
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         header, footer {
+            background-color: #34344d;
+            color: #f3edf7;
             text-align: center;
-            background-color: #263f35;
-            color: #fff5e9;
-            padding: 20px;
+            padding: 25px;
+            border-radius: 8px;
         }
 
-        h1, h2 {
+        h1, h2, h3 {
             font-family: Georgia, serif;
         }
 
         main {
-            background-color: #fffaf2;
-            padding: 25px;
-            margin: 20px auto;
+            background-color: #faf7fc;
+            margin: 25px auto;
+            padding: 30px;
+            border-radius: 8px;
         }
 
-        a, a:visited {
-            color: #74492e;
-        }
-
-        footer a, footer a:visited {
-            color: #f5dfb3;
+        figure {
+            margin: 25px auto;
+            text-align: center;
         }
 
         img {
             max-width: 100%;
+            width: 450px;
             height: auto;
+            border-radius: 8px;
+        }
+
+        figcaption {
+            font-style: italic;
+        }
+
+        a, a:visited {
+            color: #824b26;
+        }
+
+        footer a, footer a:visited {
+            color: #f3d5ad;
         }
 
         @media (max-width: 600px) {
@@ -58,28 +71,36 @@
             }
         }
     </style>
+
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
         <h1>Shruthi Srinivasan</h1>
-        <p><em>Learning, creating, and exploring.</em></p>
+        <p><em>Always learning and exploring.</em></p>
     </header>
 
     <main>
         <h2>Personal Homepage</h2>
-        <p>Welcome to my website! I am a Computer Science student at UNC Charlotte with a concentration in Data Science.</p>
+
+        <p>Hi! My name is Shruthi Srinivasan, and I am a Computer Science student at UNC Charlotte concentrating in Data Science. I am interested in software development, technology, and finding creative solutions to problems.</p>
+
+        <h3>About Me</h3>
+
+        <p>Outside of school, I enjoy traveling, hiking, staying active, and spending time with my friends and family. I also enjoy learning about new technologies and developing my technical skills.</p>
 
         <figure>
             <img src="images/hiking.jpg" alt="Scenic mountain hiking trail">
-            <figcaption>I enjoy hiking and exploring new places.</figcaption>
+            <figcaption>Exploring nature and spending time outdoors.</figcaption>
         </figure>
 
-        <p><a href="itis3135/">ITIS 3135 Course Website</a></p>
+        <h3>Explore My Work</h3>
+
+        <p>You can find my projects on GitHub and explore my <a href="itis3135/">ITIS3135 course website</a>.</p>
     </main>
 
     <footer>
-        <nav aria-label="External links">
+        <nav aria-label="External profiles">
             <a href="https://github.com/ssrinivasan422">GitHub</a>
         </nav>
         <p>Designed by Shruthi Srinivasan</p>
