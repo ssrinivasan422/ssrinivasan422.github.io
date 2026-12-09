@@ -2,470 +2,458 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="A personal website about hiking, trails, and getting outdoors.">
-  <title>Wandering Trails | Hiking</title>
-  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A personal website about hiking, trails, and getting outdoors.">
+    <title>Wandering Trails | Hiking</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
 
-  <style>
-    :root {
-      --pine: #304f43;
-      --pine-dark: #233b33;
-      --cream: #f4efe3;
-      --paper: #fff9ee;
-      --tan: #dfcbae;
-      --copper: #835940;
-    }
+    <style>
+        :root {
+            --pine: #304f43;
+            --pine-dark: #233b33;
+            --cream: #f4efe3;
+            --paper: #fff9ee;
+            --tan: #dfcbae;
+            --copper: #835940;
+        }
 
-    * {
-      box-sizing: border-box;
-    }
+        * {
+            box-sizing: border-box;
+        }
 
-    body {
-      margin: 0;
-      color: var(--pine-dark);
-      background: var(--cream);
-      font-family: Arial, Helvetica, sans-serif;
-      line-height: 1.65;
-    }
+        body {
+            margin: 0;
+            color: var(--pine-dark);
+            background: var(--cream);
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.65;
+        }
 
-    header {
-      background: var(--pine);
-      color: var(--cream);
-      padding: 2rem max(1rem, calc((100vw - 980px)/2));
-    }
+        header {
+            background: var(--pine);
+            color: var(--cream);
+            padding: 2rem max(1rem, calc((100vw - 980px)/2));
+        }
 
-    h1, h2, h3 {
-      font-family: Georgia, serif;
-      line-height: 1.2;
-    }
+        h1, h2, h3 {
+            font-family: Georgia, serif;
+            line-height: 1.2;
+        }
 
-    h1 {
-      font-size: 2.55rem;
-      margin: 0 0 0.2rem;
-    }
+        h1 {
+            font-size: 2.55rem;
+            margin: 0 0 0.2rem;
+        }
 
-    h2 {
-      font-size: 2.3rem;
-      margin: 0.25rem 0 1rem;
-      color: var(--pine);
-    }
+        h2 {
+            font-size: 2.3rem;
+            margin: 0.25rem 0 1rem;
+            color: var(--pine);
+        }
 
-    h3 {
-      font-size: 1.35rem;
-      margin: 0 0 0.7rem;
-    }
+        h3 {
+            font-size: 1.35rem;
+            margin: 0 0 0.7rem;
+        }
 
-    header p {
-      margin: 0.2rem 0 1.4rem;
-      color: #f0e1c8;
-    }
+        header p {
+            margin: 0.2rem 0 1.4rem;
+            color: #f0e1c8;
+        }
 
-    nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.6rem;
-    }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.6rem;
+        }
 
-    nav a {
-      text-decoration: none;
-      font-weight: bold;
-      background: #e3d5bd;
-      color: #344b3f;
-      padding: 0.45rem 0.85rem;
-      border-radius: 6px;
-    }
+        nav a {
+            text-decoration: none;
+            font-weight: bold;
+            background: #e3d5bd;
+            color: #344b3f;
+            padding: 0.45rem 0.85rem;
+            border-radius: 6px;
+        }
 
-    nav a:visited {
-      color: #344b3f;
-    }
+        nav a:visited {
+            color: #344b3f;
+        }
 
-    nav a:hover,
-    nav a:focus-visible,
-    nav a[aria-current="page"] {
-      background: #f9f1e0;
-      outline-offset: 3px;
-      box-shadow: inset 0 -3px #b17b4c;
-    }
+        nav a:hover,
+        nav a:focus-visible,
+        nav a[aria-current="page"] {
+            background: #f9f1e0;
+            outline-offset: 3px;
+            box-shadow: inset 0 -3px #b17b4c;
+        }
 
-    main {
-      max-width: 980px;
-      margin: 2rem auto;
-      padding: 0 1rem;
-      min-height: 500px;
-    }
+        main {
+            max-width: 980px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            min-height: 500px;
+        }
 
-    main section {
-      background: var(--paper);
-      border: 1px solid var(--tan);
-      border-radius: 14px;
-      padding: clamp(1.2rem, 4vw, 2.5rem);
-      box-shadow: 0 8px 24px #304f4312;
-    }
+        main section {
+            background: var(--paper);
+            border: 1px solid var(--tan);
+            border-radius: 14px;
+            padding: clamp(1.2rem, 4vw, 2.5rem);
+            box-shadow: 0 8px 24px #304f4312;
+        }
 
-    main section[hidden] {
-      display: none;
-    }
+        main section[hidden] {
+            display: none;
+        }
 
-    main section > p {
-      max-width: 76ch;
-    }
+        main section > p {
+            max-width: 76ch;
+        }
 
-    figure {
-      margin: 1.5rem 0;
-    }
+        figure {
+            margin: 1.5rem 0;
+        }
 
-    figure img {
-      width: 100%;
-      height: auto;
-      display: block;
-      border-radius: 10px;
-      border: 1px solid #b0b99c;
-    }
+        figure img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-radius: 10px;
+            border: 1px solid #b0b99c;
+        }
 
-    figcaption {
-      margin-top: 0.6rem;
-      font-size: 0.94rem;
-      color: #635445;
-    }
+        figcaption {
+            margin-top: 0.6rem;
+            font-size: 0.94rem;
+            color: #635445;
+        }
 
-    figcaption p {
-      margin: 0.3rem 0 0;
-    }
+        figcaption p {
+            margin: 0.3rem 0 0;
+        }
 
-    aside {
-      background: #eee7d7;
-      border-left: 4px solid var(--copper);
-      padding: 1rem 1.25rem;
-      margin-top: 1.5rem;
-    }
+        aside {
+            background: #eee7d7;
+            border-left: 4px solid var(--copper);
+            padding: 1rem 1.25rem;
+            margin-top: 1.5rem;
+        }
 
-    aside p {
-      margin: 0.4rem 0;
-    }
+        aside p {
+            margin: 0.4rem 0;
+        }
 
-    a {
-      color: #74492e;
-    }
+        a {
+            color: #74492e;
+        }
 
-    a:visited {
-      color: #74492e;
-    }
+        a:visited {
+            color: #74492e;
+        }
 
-    a:hover {
-      color: #4b3527;
-    }
+        a:hover {
+            color: #4b3527;
+        }
 
-    footer {
-      background: #e5dac6;
-      padding: 1.5rem 1rem 2rem;
-      text-align: center;
-    }
+        footer {
+            background: #e5dac6;
+            padding: 1.5rem 1rem 2rem;
+            text-align: center;
+        }
 
-    footer p {
-      margin: 0.45rem auto;
-      max-width: 75ch;
-    }
+        footer p {
+            margin: 0.45rem auto;
+            max-width: 75ch;
+        }
 
-    footer a {
-      font-weight: 600;
-    }
+        footer a {
+            font-weight: 600;
+        }
 
-    footer nav {
-      justify-content: center;
-      margin: 1rem auto;
-    }
+        footer nav {
+            justify-content: center;
+            margin: 1rem auto;
+        }
 
-    footer nav a {
-      border: 1px solid #947b60;
-      background: #f8f0e2;
-    }
+        footer nav a {
+            border: 1px solid #947b60;
+            background: #f8f0e2;
+        }
 
-    @media (max-width: 600px) {
-      header {
-        padding: 1.5rem 1rem;
-      }
+        @media (max-width: 600px) {
+            header {
+                padding: 1.5rem 1rem;
+            }
 
-      h1 {
-        font-size: 2rem;
-      }
+            h1 {
+                font-size: 2rem;
+            }
 
-      h2 {
-        font-size: 1.8rem;
-      }
+            h2 {
+                font-size: 1.8rem;
+            }
 
-      nav a {
-        font-size: 0.88rem;
-      }
+            nav a {
+                font-size: 0.88rem;
+            }
 
-      main {
-        margin: 1rem auto;
-      }
-    }
-  </style>
+            main {
+                margin: 1rem auto;
+            }
+        }
+    </style>
 
-  <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
 
-  <header>
-    <h1>Wandering Trails</h1>
-    <p><em>Small hikes, big views ✦ A personal guide to getting outdoors</em></p>
+    <header>
+        <h1>Wandering Trails</h1>
+        <p><em>Small hikes, big views ✦ A personal guide to getting outdoors</em></p>
 
-    <nav aria-label="Hobby page navigation">
-      <a href="#what" data-page="what" aria-current="page">What</a>
-      <a href="#who" data-page="who">Who</a>
-      <a href="#when" data-page="when">When</a>
-      <a href="#where" data-page="where">Where</a>
-      <a href="#how" data-page="how">How</a>
-      <a href="#why" data-page="why">Why</a>
-      <a href="#ai-prompts" data-page="ai-prompts">AI Prompts</a>
-    </nav>
-  </header>
+        <nav aria-label="Hobby page navigation">
+            <a href="#what" data-page="what" aria-current="page">What</a>
+            <a href="#who" data-page="who">Who</a>
+            <a href="#when" data-page="when">When</a>
+            <a href="#where" data-page="where">Where</a>
+            <a href="#how" data-page="how">How</a>
+            <a href="#why" data-page="why">Why</a>
+            <a href="#ai-prompts" data-page="ai-prompts">AI Prompts</a>
+        </nav>
+    </header>
 
-  <main id="content">
+    <main id="content">
 
-    <!-- WHAT: HOME PAGE -->
-    <section id="what" aria-labelledby="what-heading">
+        <!-- WHAT: HOME PAGE -->
+        <section id="what" aria-labelledby="what-heading">
 
-      <h2 id="what-heading">What ✦ Welcome to the Trail</h2>
+            <h2 id="what-heading">What ✦ Welcome to the Trail</h2>
 
-      <p>Hiking is one of my favorite ways to get outside, explore somewhere new, and take a break from a busy week. It can be a quick walk through a local park or a full-day adventure in the mountains.</p>
+            <p>Hiking is one of my favorite ways to get outside, explore somewhere new, and take a break from a busy week. It can be a quick walk through a local park or a full-day adventure in the mountains.</p>
 
-      <p>My favorite part is reaching a viewpoint after the climb. The scenery is rewarding, but the walk itself is just as good.</p>
+            <p>My favorite part is reaching a viewpoint after the climb. The scenery is rewarding, but the walk itself is just as good.</p>
 
-      <p>Start simple: choose a short marked trail, bring water, and leave enough daylight to return comfortably.</p>
+            <p>Start simple: choose a short marked trail, bring water, and leave enough daylight to return comfortably.</p>
 
-      <figure>
-        <img src="images/what.jpg"
-             alt="Scenic hiking trail leading toward mountains">
+            <figure>
+                <img src="images/what.jpg"
+                    alt="Scenic hiking trail leading toward mountains">
 
-        <figcaption>
-          A beautiful mountain trail surrounded by greenery.
-          <p><em>AI prompt used: Help me choose an appropriate hiking photograph for the homepage of my hobby website. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+                <figcaption>
+                    A beautiful mountain trail surrounded by greenery.
+                    <p><em>AI prompt used: Help me choose an appropriate hiking photograph for the homepage of my hobby website. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-      <aside>
-        <h3>Trail Tip</h3>
-        <p>For a first hike, start with an easy marked route and keep it short enough to enjoy.</p>
-      </aside>
+            <aside>
+                <h3>Trail Tip</h3>
+                <p>For a first hike, start with an easy marked route and keep it short enough to enjoy.</p>
+            </aside>
 
-    </section>
+        </section>
 
+        <!-- WHO: ABOUT ME -->
+        <section id="who" aria-labelledby="who-heading" hidden>
 
-    <!-- WHO: ABOUT ME -->
-    <section id="who" aria-labelledby="who-heading" hidden>
+            <h2 id="who-heading">Who ✦ The Person Behind the Backpack</h2>
 
-      <h2 id="who-heading">Who ✦ The Person Behind the Backpack</h2>
+            <p>I am a college student who enjoys discovering trails, spending time outdoors, and making small adventures part of my routine.</p>
 
-      <p>I am a college student who enjoys discovering trails, spending time outdoors, and making small adventures part of my routine.</p>
+            <p>I like hiking with friends because we can talk while we walk, but going at my own pace can also be relaxing.</p>
 
-      <p>I like hiking with friends because we can talk while we walk, but going at my own pace can also be relaxing.</p>
+            <p>You do not need to be an expert to start hiking. Beginners, casual walkers, and experienced hikers can all find trails that fit them.</p>
 
-      <p>You do not need to be an expert to start hiking. Beginners, casual walkers, and experienced hikers can all find trails that fit them.</p>
+            <figure>
+                <img src="images/who.jpg"
+                    alt="Hiker exploring a wooded trail">
 
-      <figure>
-        <img src="images/who.jpg"
-             alt="Hiker exploring a wooded trail">
+                <figcaption>
+                    Exploring a quiet forest trail.
+                    <p><em>AI prompt used: Suggest an image that represents someone who enjoys hiking and spending time outdoors. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-        <figcaption>
-          Exploring a quiet forest trail.
-          <p><em>AI prompt used: Suggest an image that represents someone who enjoys hiking and spending time outdoors. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+        </section>
 
-    </section>
+        <!-- WHEN: BEST TIMES TO HIKE -->
+        <section id="when" aria-labelledby="when-heading" hidden>
 
+            <h2 id="when-heading">When ✦ Picking the Right Day</h2>
 
-    <!-- WHEN: BEST TIMES TO HIKE -->
-    <section id="when" aria-labelledby="when-heading" hidden>
+            <p>Fall is my favorite season for hiking because of the colorful leaves and cooler temperatures. Spring is also great when everything starts turning green again.</p>
 
-      <h2 id="when-heading">When ✦ Picking the Right Day</h2>
+            <p>In summer, I prefer an early morning start to avoid the hottest part of the day. In winter, I stick to easier routes and check trail conditions first.</p>
 
-      <p>Fall is my favorite season for hiking because of the colorful leaves and cooler temperatures. Spring is also great when everything starts turning green again.</p>
+            <p>Before heading out, I check the weather, sunset time, trail notices, and how long the hike should take.</p>
 
-      <p>In summer, I prefer an early morning start to avoid the hottest part of the day. In winter, I stick to easier routes and check trail conditions first.</p>
+            <figure>
+                <img src="images/when.jpg"
+                    alt="Golden autumn forest illuminated by sunlight">
 
-      <p>Before heading out, I check the weather, sunset time, trail notices, and how long the hike should take.</p>
+                <figcaption>
+                    Warm sunlight and colorful foliage along a forest trail.
+                    <p><em>AI prompt used: Recommend a photograph that represents the best seasons for hiking, especially autumn. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-      <figure>
-        <img src="images/when.jpg"
-             alt="Golden autumn forest illuminated by sunlight">
+            <aside>
+                <h3>My Seasonal Preference</h3>
+                <p>Fall for colorful leaves ✦ Spring for mild weather ✦ Summer for early starts</p>
+            </aside>
 
-        <figcaption>
-          Warm sunlight and colorful foliage along a forest trail.
-          <p><em>AI prompt used: Recommend a photograph that represents the best seasons for hiking, especially autumn. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+        </section>
 
-      <aside>
-        <h3>My Seasonal Preference</h3>
-        <p>Fall for colorful leaves ✦ Spring for mild weather ✦ Summer for early starts</p>
-      </aside>
+        <!-- WHERE: HIKING LOCATIONS -->
+        <section id="where" aria-labelledby="where-heading" hidden>
 
-    </section>
+            <h2 id="where-heading">Where ✦ Places I Want to Explore</h2>
 
+            <p>North Carolina has so many places to hike, from neighborhood greenways to mountain trails. I love the variety of scenery.</p>
 
-    <!-- WHERE: HIKING LOCATIONS -->
-    <section id="where" aria-labelledby="where-heading" hidden>
+            <p>The Blue Ridge Mountains are great for mountain views, while local parks are convenient for a shorter afternoon outside.</p>
 
-      <h2 id="where-heading">Where ✦ Places I Want to Explore</h2>
+            <p>Some places on my hiking list include Crowders Mountain, Pilot Mountain, and the Boone area. I always check the official trail information before visiting.</p>
 
-      <p>North Carolina has so many places to hike, from neighborhood greenways to mountain trails. I love the variety of scenery.</p>
+            <figure>
+                <img src="images/where.jpg"
+                    alt="Rocky mountain overlook beneath a blue sky">
 
-      <p>The Blue Ridge Mountains are great for mountain views, while local parks are convenient for a shorter afternoon outside.</p>
+                <figcaption>
+                    A mountain overlook with a scenic view of the surrounding landscape.
+                    <p><em>AI prompt used: Help me select a photograph that represents mountain hiking destinations and scenic overlooks. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-      <p>Some places on my hiking list include Crowders Mountain, Pilot Mountain, and the Boone area. I always check the official trail information before visiting.</p>
+            <aside>
+                <h3>Helpful Resources</h3>
+                <p>Trail conditions and closures can change. Visit <a href="https://www.ncparks.gov/">North Carolina State Parks</a> before a trip.</p>
+            </aside>
 
-      <figure>
-        <img src="images/where.jpg"
-             alt="Rocky mountain overlook beneath a blue sky">
+        </section>
 
-        <figcaption>
-          A mountain overlook with a scenic view of the surrounding landscape.
-          <p><em>AI prompt used: Help me select a photograph that represents mountain hiking destinations and scenic overlooks. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+        <!-- HOW: GETTING STARTED -->
+        <section id="how" aria-labelledby="how-heading" hidden>
 
-      <aside>
-        <h3>Helpful Resources</h3>
-        <p>Trail conditions and closures can change. Visit <a href="https://www.ncparks.gov/">North Carolina State Parks</a> before a trip.</p>
-      </aside>
+            <h2 id="how-heading">How ✦ My Basic Hiking Routine</h2>
 
-    </section>
+            <p>First, I choose a trail that matches my schedule and energy level. I read the distance, elevation gain, and current trail information.</p>
 
+            <p>I pack water, a snack, a charged phone, comfortable shoes, and a light layer. For longer hikes, I bring a map and additional safety supplies.</p>
 
-    <!-- HOW: GETTING STARTED -->
-    <section id="how" aria-labelledby="how-heading" hidden>
+            <p>On the trail, I follow marked paths, take breaks when needed, carry out trash, and tell someone where I am going.</p>
 
-      <h2 id="how-heading">How ✦ My Basic Hiking Routine</h2>
+            <figure>
+                <img src="images/how.jpg"
+                    alt="Hiking backpack and trekking pole in the mountains">
 
-      <p>First, I choose a trail that matches my schedule and energy level. I read the distance, elevation gain, and current trail information.</p>
+                <figcaption>
+                    A backpack and hiking equipment prepared for an outdoor adventure.
+                    <p><em>AI prompt used: Suggest a photograph showing basic hiking equipment for the How section of my website. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-      <p>I pack water, a snack, a charged phone, comfortable shoes, and a light layer. For longer hikes, I bring a map and additional safety supplies.</p>
+            <aside>
+                <h3>Quick Packing Checklist</h3>
+                <ul>
+                    <li>Water and a snack</li>
+                    <li>Comfortable shoes and weather-appropriate layers</li>
+                    <li>Phone and route information</li>
+                    <li>Basic first-aid supplies</li>
+                </ul>
+            </aside>
 
-      <p>On the trail, I follow marked paths, take breaks when needed, carry out trash, and tell someone where I am going.</p>
+        </section>
 
-      <figure>
-        <img src="images/how.jpg"
-             alt="Hiking backpack and trekking pole in the mountains">
+        <!-- WHY: BENEFITS OF HIKING -->
+        <section id="why" aria-labelledby="why-heading" hidden>
 
-        <figcaption>
-          A backpack and hiking equipment prepared for an outdoor adventure.
-          <p><em>AI prompt used: Suggest a photograph showing basic hiking equipment for the How section of my website. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+            <h2 id="why-heading">Why ✦ The Reason I Keep Going Back</h2>
 
-      <aside>
-        <h3>Quick Packing Checklist</h3>
-        <ul>
-          <li>Water and a snack</li>
-          <li>Comfortable shoes and weather-appropriate layers</li>
-          <li>Phone and route information</li>
-          <li>Basic first-aid supplies</li>
-        </ul>
-      </aside>
+            <p>Hiking makes it easier for me to unplug and pay attention to what is around me instead of constantly looking at a screen.</p>
 
-    </section>
+            <p>It is also an enjoyable way to move my body without feeling like I am doing a structured workout.</p>
 
+            <p>Most of all, the views, fresh air, and feeling of completing a trail make every trip memorable.</p>
 
-    <!-- WHY: BENEFITS OF HIKING -->
-    <section id="why" aria-labelledby="why-heading" hidden>
+            <figure>
+                <img src="images/why.jpg"
+                    alt="Green mountain valley with snowy peaks in the distance">
 
-      <h2 id="why-heading">Why ✦ The Reason I Keep Going Back</h2>
+                <figcaption>
+                    A peaceful mountain landscape surrounded by nature.
+                    <p><em>AI prompt used: Recommend an image showing the peaceful and rewarding experience of hiking. The photograph itself was not AI-generated.</em></p>
+                </figcaption>
+            </figure>
 
-      <p>Hiking makes it easier for me to unplug and pay attention to what is around me instead of constantly looking at a screen.</p>
+        </section>
 
-      <p>It is also an enjoyable way to move my body without feeling like I am doing a structured workout.</p>
+        <!-- AI PROMPTS -->
+        <section id="ai-prompts" aria-labelledby="ai-prompts-heading" hidden>
 
-      <p>Most of all, the views, fresh air, and feeling of completing a trail make every trip memorable.</p>
+            <h2 id="ai-prompts-heading">AI Prompts ✦ AI Assistance and Transparency</h2>
 
-      <figure>
-        <img src="images/why.jpg"
-             alt="Green mountain valley with snowy peaks in the distance">
+            <p>I used ChatGPT to help draft and organize this hobby website, including HTML, CSS, JavaScript, and website content.</p>
 
-        <figcaption>
-          A peaceful mountain landscape surrounded by nature.
-          <p><em>AI prompt used: Recommend an image showing the peaceful and rewarding experience of hiking. The photograph itself was not AI-generated.</em></p>
-        </figcaption>
-      </figure>
+            <p>I also used AI to help select appropriate images for each section and organize the website according to the assignment requirements.</p>
 
-    </section>
+            <p>The hiking photographs used on the website were sourced separately and were not AI-generated. The illustration in this section is original AI-assisted SVG artwork.</p>
 
+            <figure>
+                <img src="images/ai-prompts-landscape.svg"
+                    alt="Illustrated mountain landscape with trees and a winding trail">
 
-    <!-- AI PROMPTS -->
-    <section id="ai-prompts" aria-labelledby="ai-prompts-heading" hidden>
+                <figcaption>
+                    An original mountain illustration used to represent the website design process.
+                    <p><em>AI prompt used: Create a minimalist vector illustration of a hiking trail with layered mountains, pine trees, and warm natural colors. Keep the style simple and suitable for a hiking website.</em></p>
+                </figcaption>
+            </figure>
 
-      <h2 id="ai-prompts-heading">AI Prompts ✦ AI Assistance and Transparency</h2>
+            <aside>
+                <h3>Prompts Used</h3>
 
-      <p>I used ChatGPT to help draft and organize this hobby website, including HTML, CSS, JavaScript, and website content.</p>
+                <ol>
+                    <li>"Build a simple, student-friendly one-file hobby website about hiking using header, main, footer, and seven sections: Who, What, When, Where, How, Why, and AI Prompts. Make What load first."</li>
 
-      <p>I also used AI to help select appropriate images for each section and organize the website according to the assignment requirements.</p>
+                    <li>"Use embedded CSS, accessible section switching with JavaScript, responsive design, and a forest-green and cream color palette."</li>
 
-      <p>The hiking photographs used on the website were sourced separately and were not AI-generated. The illustration in this section is original AI-assisted SVG artwork.</p>
+                    <li>"Generate matching original SVG hiking illustrations with mountains, pine trees, gentle paths, and warm colors."</li>
 
-      <figure>
-        <img src="images/ai-prompts-landscape.svg"
-             alt="Illustrated mountain landscape with trees and a winding trail">
+                    <li>"Help write short, natural-sounding paragraphs about why I enjoy hiking, where I go, what I pack, and the best seasons."</li>
 
-        <figcaption>
-          An original mountain illustration used to represent the website design process.
-          <p><em>AI prompt used: Create a minimalist vector illustration of a hiking trail with layered mountains, pine trees, and warm natural colors. Keep the style simple and suitable for a hiking website.</em></p>
-        </figcaption>
-      </figure>
+                    <li>"Help me find free photographs to replace the original hiking illustrations."</li>
 
-      <aside>
-        <h3>Prompts Used</h3>
+                    <li>"Update the HTML code to use my new image filenames: what.jpg, who.jpg, when.jpg, where.jpg, how.jpg, and why.jpg."</li>
+                </ol>
+            </aside>
 
-        <ol>
-          <li>"Build a simple, student-friendly one-file hobby website about hiking using header, main, footer, and seven sections: Who, What, When, Where, How, Why, and AI Prompts. Make What load first."</li>
+        </section>
 
-          <li>"Use embedded CSS, accessible section switching with JavaScript, responsive design, and a forest-green and cream color palette."</li>
+    </main>
 
-          <li>"Generate matching original SVG hiking illustrations with mountains, pine trees, gentle paths, and warm colors."</li>
+    <!-- FOOTER -->
+    <footer>
 
-          <li>"Help write short, natural-sounding paragraphs about why I enjoy hiking, where I go, what I pack, and the best seasons."</li>
+        <p><em>Take the scenic route ✦ Leave every trail better than you found it.</em></p>
 
-          <li>"Help me find free photographs to replace the original hiking illustrations."</li>
+        <p>Designed by <a href="../shruthisdesignstudio.com/">Shruthi's Design Studio</a> ©2026</p>
 
-          <li>"Update the HTML code to use my new image filenames: what.jpg, who.jpg, when.jpg, where.jpg, how.jpg, and why.jpg."</li>
-        </ol>
-      </aside>
+        <nav aria-label="Validation links">
+            <a href="https://validator.w3.org/nu/">HTML Validation</a>
+            <a href="https://jigsaw.w3.org/css-validator/">CSS Validation</a>
+            <a href="https://wave.webaim.org/">Accessibility Validation</a>
+        </nav>
 
-    </section>
+        <p>
+            <a href="../index.html">Back to ITIS 3135 Course Site</a>
+        </p>
 
-  </main>
+    </footer>
 
-
-  <!-- FOOTER -->
-  <footer>
-
-    <p><em>Take the scenic route ✦ Leave every trail better than you found it.</em></p>
-
-    <!-- TODO: Replace with your actual design firm name and URL -->
-    <p>
-      Designed by
-      <a href="../index.html">My Design Firm</a>
-    </p>
-
-    <nav aria-label="Validation links">
-      <a href="https://validator.w3.org/nu/">HTML Validation</a>
-      <a href="https://jigsaw.w3.org/css-validator/">CSS Validation</a>
-      <a href="https://wave.webaim.org/">Accessibility Validation</a>
-    </nav>
-
-    <p>
-      <a href="../index.html">Back to ITIS 3135 Course Site</a>
-    </p>
-
-  </footer>
-
-  <script src="scripts/main.js"></script>
-  <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/main.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 
 </body>
 </html>
-

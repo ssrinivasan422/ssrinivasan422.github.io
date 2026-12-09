@@ -54,3 +54,27 @@ img {
         padding: 15px;
     }
 }
+
+figure {
+    text-align: center;
+    margin: 25px auto;
+}
+
+figure img {
+    border-radius: 8px;
+}
+
+figcaption {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+blockquote {
+    text-align: center;
+    font-family: Georgia, serif;
+    margin: 30px auto;
+}
