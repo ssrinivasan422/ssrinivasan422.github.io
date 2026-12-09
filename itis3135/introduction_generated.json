@@ -1,0 +1,79 @@
+{
+  "firstName": "Shruthi",
+  "middleName": "",
+  "nickname": "",
+  "lastName": "Srinivasan",
+  "acknowledgment": "I understand that this is a public document, and I will not put anything here I would not want anyone to see.",
+  "acknowledgmentDate": "2026-08-31",
+  "prettyNameDivider": "|",
+  "adjectives": "Sophisticated",
+  "animal": "Swan",
+  "img": "images/shruthi.jpg",
+  "pictureAlt": "Shruthi standing on a street overlooking the water",
+  "caption": "Exploring new places during my travels.",
+  "personalInfo": {
+    "statement": "Srinivasan, Shruthi",
+    "personalBackground": "I was born and raised in Cary, NC. My family is originally from Tamil Nadu in South India. Outside of my career, my biggest passion in life is traveling. I have been hiking and camping since I was a kid and recently picked up backpacking.",
+    "professionalBackground": "Two-time summer technology intern at Fidelity Investments.",
+    "academicBackground": "Senior at UNC Charlotte majoring in Computer Science with a concentration in Data Science. I plan to graduate in Spring 2027.",
+    "primaryWorkComputer": "14-inch MacBook Pro (2023), Apple M2 Pro, 16 GB of memory, running macOS Sequoia 15.6.",
+    "primaryWorkLocation": "My apartment.",
+    "alternateComputerLocation": "Desktop computers provided by nearby libraries."
+  },
+  "courses": [
+    {
+      "department": "ITIS",
+      "courseNumber": "3135",
+      "courseTitle": "Front-End Web Application Development",
+      "reasonForTaking": "I wanted to learn more about front-end development, become a well-rounded full-stack developer, and improve my JavaScript skills."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "3162",
+      "courseTitle": "Introduction to Data Mining",
+      "reasonForTaking": "I need this course for my concentration."
+    },
+    {
+      "department": "ITCS",
+      "courseNumber": "4122",
+      "courseTitle": "Visual Analytics",
+      "reasonForTaking": "I need this course for my Computer Science requirements."
+    },
+    {
+      "department": "GEOL",
+      "courseNumber": "1200",
+      "courseTitle": "& Lab",
+      "reasonForTaking": "General education credit."
+    }
+  ],
+  "quote": "\"Just keep swimming.\"",
+  "quoteAuthor": "Dory",
+  "funnyItem": "",
+  "somethingToShare": "",
+  "footerLinks": [
+    {
+      "label": "CLT Web",
+      "url": "https://webpages.charlotte.edu/ssrini21/"
+    },
+    {
+      "label": "GitHub.io",
+      "url": "https://ssrinivasan422.github.io/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ssrinivasan422"
+    },
+    {
+      "label": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/ssrini21"
+    },
+    {
+      "label": "Codecademy",
+      "url": "https://www.codecademy.com/profiles/ssrini21"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shru-srini/"
+    }
+  ]
+}
