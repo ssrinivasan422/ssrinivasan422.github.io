@@ -1,24 +1,91 @@
 
 <!DOCTYPE html>
 <html lang="en">
-<script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Shruthi Srinivasan | Personal Homepage</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+
+    <style>
+        body {
+            background-color: #f4efe7;
+            color: #283d36;
+            font-family: Arial, sans-serif;
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        header, footer {
+            text-align: center;
+            background-color: #263f35;
+            color: #fff5e9;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            font-family: Georgia, serif;
+        }
+
+        main {
+            background-color: #fffaf2;
+            padding: 25px;
+            margin: 20px auto;
+        }
+
+        a, a:visited {
+            color: #74492e;
+        }
+
+        footer a, footer a:visited {
+            color: #f5dfb3;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            main {
+                padding: 15px;
+            }
+        }
+    </style>
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
     <header>
         <h1>Shruthi Srinivasan</h1>
+        <p><em>Learning, creating, and exploring.</em></p>
     </header>
+
     <main>
-        <h2>Welcome to My Homepage</h2>
-        <p>I am a Computer Science student at UNC Charlotte.</p>
+        <h2>Personal Homepage</h2>
+        <p>Welcome to my website! I am a Computer Science student at UNC Charlotte with a concentration in Data Science.</p>
+
+        <figure>
+            <img src="itis3135/hobby/images/what.jpg" alt="Scenic mountain hiking trail">
+            <figcaption>I enjoy hiking and exploring new places.</figcaption>
+        </figure>
+
         <p><a href="itis3135/">ITIS 3135 Course Website</a></p>
     </main>
+
     <footer>
+        <nav aria-label="External links">
+            <a href="https://github.com/ssrinivasan422">GitHub</a> |
+            <a href="itis3135/">ITIS 3135</a>
+        </nav>
         <p>Designed by Shruthi Srinivasan</p>
     </footer>
+
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 </body>
 </html>

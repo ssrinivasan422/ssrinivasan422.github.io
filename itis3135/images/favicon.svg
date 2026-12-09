@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="180" height="180" viewBox="0 0 180 180">
+    <circle cx="90" cy="90" r="85" fill="#263f35"/>
+    <path d="M32 109 Q62 79 100 109
+             Q116 91 100 65
+             Q88 43 108 34
+             Q133 26 139 47
+             L151 53 L136 59
+             Q115 54 121 78
+             Q150 133 91 141
+             Q48 145 32 109Z"
+          fill="#f4efe7"/>
+    <circle cx="128" cy="45" r="2.5" fill="#263f35"/>
+    <path d="M33 151 Q90 139 147 151"
+          stroke="#dfcbae" stroke-width="3" fill="none"/>
+</svg>
