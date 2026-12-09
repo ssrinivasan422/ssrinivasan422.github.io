@@ -1,29 +1,48 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shruthi Srinivasan's Sophisticated Swan | ITIS3135 | Survey</title>
-    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
-    <link rel="stylesheet" href="styles/default.css" />
-    <script
-      src="https://lint.page/kit/4d0fe3.js"
-      crossorigin="anonymous"
-    ></script>
-  </head>
-  <body>
-    <!-- Shared header component -->
-<div data-include="components/header.html"></div>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shruthi Srinivasan&#x27;s Sophisticated Swan | ITIS3135 | Survey</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- This div loads the shared course header. -->
+    <div data-include="components/header.html"></div>
+    <main>
+        <h2>Survey</h2>
+        <figure><img src="images/swan.svg" alt="Sophisticated Swan logo" width="180"><figcaption>Sophisticated Swan</figcaption></figure>
+<p>Help Sophisticated Swan plan travel memory kits that people will actually use. This is a demonstration survey and no responses are sent to a server.</p>
+<!-- The form collects sample preferences for this course project. -->
+<form action="survey.html" method="get" id="kit-survey">
+<fieldset><legend>Your Travel Preferences</legend>
+<label>Name <input name="name" type="text" placeholder="Your name" required></label>
+<label>Email <input name="email" type="email" placeholder="name@example.com" required></label>
+<label>Trips per year <input name="trips" type="number" min="0" max="100" placeholder="3"></label>
+<label>Favorite kit <select name="kit" required><option value="">Choose a kit</option><option value="trail">Trail Notes</option><option value="city">City Sketch</option><option value="coast">Coastal Keepsake</option><option value="garden">Garden Observations</option><option value="night">Night Sky Notes</option><option value="weekend">Weekend Memories</option></select></label>
+</fieldset>
+<fieldset><legend>Preferred Journal Style</legend>
+<label><input type="radio" name="style" value="writing" required> Writing</label>
+<label><input type="radio" name="style" value="sketching"> Sketching</label>
+<label><input type="radio" name="style" value="both"> Both</label>
+</fieldset>
+<fieldset><legend>Useful Features</legend>
+<label><input type="checkbox" name="feature" value="prompts"> Prompt cards</label>
+<label><input type="checkbox" name="feature" value="postcards"> Postcards</label>
+<label><input type="checkbox" name="feature" value="notebook"> Pocket notebook</label>
+</fieldset>
+<label>Suggestions <textarea name="suggestions" placeholder="What would you add?"></textarea></label>
+<button type="submit">Submit</button> <button type="reset">Reset</button>
+</form><!-- Status text for local survey submission. --><p id="survey-message" role="status"></p>
 
-    <main><h2>Survey</h2><img src="images/swan.svg" alt="Sophisticated Swan logo" width="180"><p>My freeCodeCamp Survey project will be displayed here.</p></main>
-
-    <!-- Shared footer component -->
-<div data-include="components/footer.html"></div>
-
-    <script
-      src="https://divonbriesen.github.io/teaching/tools/standards-check.js"
-      defer
-    ></script>
-  <script src="scripts/include_components.js"></script>
+    </main>
+    <!-- This div loads the shared course footer. -->
+    <div data-include="components/footer.html"></div>
+    <script src="scripts/include_components.js"></script>
+    
+    <script src="scripts/kit_survey.js"></script>
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
 </body>
 </html>

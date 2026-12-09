@@ -1,0 +1,17 @@
+/* Warm paper and plum colors distinguish this business from the course site. */
+* { box-sizing: border-box; }
+body { max-width: 1050px; margin: auto; padding: 20px; background: #efe1cf; color: #392f45; font-family: Verdana, sans-serif; line-height: 1.7; }
+header, footer { background: #392f45; color: #fff4df; padding: 24px; text-align: center; border-radius: 16px; }
+h1, h2, h3 { font-family: Georgia, serif; }
+header h1 { font-size: 2.5rem; margin: 0; }
+main { background: #fff4df; border-radius: 16px; padding: 30px; margin: 20px 0; }
+a, a:visited { color: #78422c; }
+header a, header a:visited, footer a, footer a:visited { color: #ffe3b7; }
+nav { line-height: 2.2; }
+figure { text-align: center; margin: 20px auto; }
+img { max-width: 100%; height: auto; }
+figcaption { font-style: italic; }
+/* Product list uses a responsive grid to display each kit. */
+.kit-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px; padding: 0; list-style: none; }
+.kit-list li { border: 1px solid #ad9379; border-radius: 10px; padding: 12px; }
+@media (max-width: 600px) { body { padding: 8px; } main, header, footer { padding: 16px; } }

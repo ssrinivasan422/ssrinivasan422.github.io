@@ -105,3 +105,22 @@ h6 {
     max-width: 100%;
     height: auto;
 }
+
+/* M09 and M12: responsive project cards and readable, labeled form controls. */
+.swan-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.swan-grid article { border: 1px solid #a7967e; border-radius: 8px; padding: 12px; }
+.swan-grid figure { margin: 12px 0; }
+main table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+main th, main td { border: 1px solid #a7967e; padding: 8px; text-align: left; overflow-wrap: anywhere; }
+main th { background: #263f35; color: #fff5e9; }
+main form { max-width: 850px; margin: 20px auto; }
+main fieldset { border: 1px solid #a7967e; border-radius: 8px; padding: 15px; margin: 15px 0; min-width: 0; }
+main legend { font-weight: bold; }
+main label { display: block; margin: 10px 0; }
+main input:not([type="radio"]):not([type="checkbox"]), main select, main textarea { display: block; width: 100%; max-width: 100%; box-sizing: border-box; font: inherit; color: #283d36; background: #fffaf2; border: 1px solid #786b59; border-radius: 4px; padding: 8px; }
+main textarea { min-height: 85px; }
+main button { background: #263f35; color: #fff5e9; font: inherit; border: 1px solid #263f35; border-radius: 5px; padding: 8px 12px; margin: 4px; cursor: pointer; }
+main button:focus-visible, main input:focus-visible, main textarea:focus-visible { outline: 2px solid #74492e; outline-offset: 2px; }
+/* Export textarea holds raw code and can scroll horizontally. */
+#export-text { font-family: monospace; min-height: 300px; white-space: pre; }
+@media (max-width: 600px) { main th, main td { padding: 4px; font-size: 0.8rem; } }
