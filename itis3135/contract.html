@@ -10,21 +10,8 @@
     <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
 </head>
 <body>
-    <header>
-        <h1>Shruthi Srinivasan's Sophisticated Swan | ITIS3135</h1>
-        <p><em>Creating with purpose and simplicity.</em></p>
-
-        <nav aria-label="Main navigation">
-            <a href="index.html">Home</a> |
-            <a href="contract.html">Contract</a> |
-            <a href="introduction.html">Introduction</a> |
-            <a href="about.html">About</a>
-        </nav>
-
-        <nav aria-label="Secondary navigation">
-            <a href="hobby/">Hobby</a>
-        </nav>
-    </header>
+    <!-- Shared header component -->
+<div data-include="components/header.html"></div>
 
     <main>
         <h2>Contract</h2>
@@ -40,20 +27,10 @@
         <p>Signed: <em>Shruthi Srinivasan, December 8, 2026</em></p>
     </main>
 
-    <footer>
-        <nav aria-label="External profiles">
-            <a href="https://webpages.charlotte.edu/ssrini21/">CLT Web</a> |
-            <a href="https://github.com/ssrinivasan422">GitHub</a> |
-            <a href="https://ssrinivasan422.github.io/">GitHub.io</a> |
-            <a href="https://ssrinivasan422.github.io/itis3135/">GitHub Course Site</a> |
-            <a href="https://www.freecodecamp.org/ssrini21">freeCodeCamp</a> |
-            <a href="https://www.codecademy.com/profiles/ssrini21">Codecademy</a> |
-            <a href="https://www.linkedin.com/in/shru-srini/">LinkedIn</a>
-        </nav>
-
-        <p>Designed by <a href="shruthisdesignstudio.com/">Shruthi's Design Studio</a> ©2026</p>
-</footer>
+    <!-- Shared footer component -->
+<div data-include="components/footer.html"></div>
 
     <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+<script src="scripts/include_components.js"></script>
 </body>
 </html>

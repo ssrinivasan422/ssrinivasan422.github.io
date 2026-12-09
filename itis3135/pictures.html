@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shruthi Srinivasan's Sophisticated Swan | ITIS3135 | Pictures</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+    <link rel="stylesheet" href="styles/default.css">
+    <script src="https://lint.page/kit/4d0fe3.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div data-include="components/header.html"></div>
+
+    <main>
+        <h2>Everything Pictures</h2>
+
+        <p>
+            This page demonstrates different image formats, resizing methods, and proportional changes.
+            It shows how images behave when they are properly reduced, improperly stretched, and enlarged
+            beyond their ideal size. It also compares a large image from Pexels with a personal image I took myself.
+        </p>
+
+        <section>
+            <h3>Demonstrating Image Manipulation with a Pexels Photo</h3>
+
+            <p>
+                <p>
+                I chose this image because it has a lot of detail, color,
+                and structure, which makes it useful for comparing file
+                formats and distortions. The image was photographed by
+                <a href="https://www.pexels.com/photo/crossing-tagus-river-lisbon-27926305/" target="_blank" rel="noopener">Henrique Baldy on Pexels</a>.
+                It shows a scenic view across the Tagus River in Lisbon.
+                The original format is JPG, and the original image size
+                is 4032 by 3024 pixels at about 1.81 MB.
+                </p>
+            </p>
+
+            <article>
+                <h4>Original Image Links</h4>
+                <p>
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.jpg" target="_blank">Original JPG</a> |
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-color.gif" target="_blank">Original as GIF</a> |
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-grayscale.jpg" target="_blank">Grayscale JPG</a> |
+                    <a href="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-black-and-white.png" target="_blank">Black and White PNG</a>
+                </p>
+            </article>
+
+            <article>
+                <h4>Original Image</h4>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.jpg" alt="Scenic river view in Lisbon photographed by Henrique Baldy" style="width: 100%; max-width: 700px;">
+                    <figcaption>Original high resolution JPG image from Pexels.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Downsizing Image with CSS</h4>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels.jpg" alt="Pexels image resized smaller using CSS" style="width: 600px; height: auto;">
+                    <figcaption>
+                        This uses the original large image but displays it smaller with CSS while keeping the correct proportions.
+                    </figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-600x450.jpg" alt="Properly resized reduced version of the Pexels image">
+                    <figcaption>
+                        This version was properly reduced in an editor to 600 by 450 pixels, which is more suitable for web display.
+                    </figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4><div class="image-comparison">
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-600x302.jpg" alt="Pexels image squished vertically">
+                    <figcaption>600 by 302 version. This image is flattened vertically.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-600x202.jpg" alt="Pexels image flattened even more vertically">
+                    <figcaption>600 by 202 version. This image is flattened even more vertically.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-402x450.jpg" alt="Pexels image compressed horizontally">
+                    <figcaption>402 by 450 version. This image is compressed horizontally.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-269x450.jpg" alt="Pexels image compressed even more horizontally">
+                    <figcaption>269 by 450 version. This image is compressed even more horizontally.</figcaption>
+                </figure>
+            </div></article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4><div class="image-comparison">
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-600x450.jpg" alt="Properly reduced web-sized Pexels image" style="width: 600px; height: auto;">
+                    <figcaption>This is the properly reduced 600 by 450 image shown at its intended display size.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/crossing-tagus-river-lisbon-27926305@henrique-baldy_pexels-150x112.jpg" alt="Very small version of the Pexels image enlarged with CSS" style="width: 600px; height: auto;">
+                    <figcaption>
+                        This 150 by 112 image is being enlarged with CSS to the same display size, which causes visible quality loss.
+                    </figcaption>
+                </figure>
+            </div></article>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>Demonstrating Image Manipulation with My Personal Geometry Photo</h3>
+
+            <p>
+                For my personal image, I used a photo of a round object next to part of my body so I could compare
+                proportions more clearly. I picked this kind of image because the circular object makes distortions easier
+                to notice. The image is a JPG and its original size is 3024 by 4032 pixels at about 1.64 MB.
+            </p>
+
+            <article>
+                <h4>Original Image Links</h4>
+                <p>
+                    <a href="images/plate-next-to-hand@shruthi.jpg" target="_blank">Original JPG</a> |
+                    <a href="images/plate-next-to-hand@shruthi-color.gif" target="_blank">Original as GIF</a> |
+                    <a href="images/plate-next-to-hand@shruthi-grayscale.jpg" target="_blank">Grayscale JPG</a> |
+                    <a href="images/plate-next-to-hand@shruthi-black-and-white.png" target="_blank">Black and White PNG</a>
+                </p>
+            </article>
+
+            <article>
+                <h4>Original Image</h4>
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi.jpg" alt="Personal photo showing a round object next to my hand" style="width: 100%; max-width: 700px;">
+                    <figcaption>Original personal JPG image.</figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Downsizing Image with CSS</h4>
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi.jpg" alt="Personal image resized smaller using CSS" style="width: 600px; height: auto;">
+                    <figcaption>
+                        This uses the original large image but displays it smaller with CSS while preserving the correct proportions.
+                    </figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Proper Reduction of Image with Editor</h4>
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-600x800.jpg" alt="Properly resized reduced version of the personal image">
+                    <figcaption>
+                        This version was properly reduced in an editor to 600 by 800 pixels for better use on a webpage.
+                    </figcaption>
+                </figure>
+            </article>
+
+            <article>
+                <h4>Improper Image Proportions with CSS</h4><div class="image-comparison">
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-600x536.jpg" alt="Personal image flattened vertically">
+                    <figcaption>600 by 536 version. This image is flattened vertically.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-600x359.jpg" alt="Personal image flattened even more vertically">
+                    <figcaption>600 by 359 version. This image is flattened even more vertically.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-402x800.jpg" alt="Personal image compressed horizontally">
+                    <figcaption>402 by 800 version. This image is compressed horizontally.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-269x800.jpg" alt="Personal image compressed even more horizontally">
+                    <figcaption>269 by 800 version. This image is compressed even more horizontally.</figcaption>
+                </figure>
+            </div></article>
+
+            <article>
+                <h4>Improper Enlarging with CSS</h4><div class="image-comparison">
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-600x800.jpg" alt="Properly reduced personal image" style="width: 600px; height: auto;">
+                    <figcaption>This is the properly reduced 600 by 800 image shown at its intended size.</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="images/plate-next-to-hand@shruthi-150x200.jpg" alt="Very small personal image enlarged with CSS" style="width: 600px; height: auto;">
+                    <figcaption>
+                        This 150 by 200 image is enlarged to the same display size, which makes the quality noticeably worse.
+                    </figcaption>
+                </figure>
+            </div></article>
+        </section>
+
+        <hr>
+
+        <section>
+            <h3>AI Use and Reflection</h3>
+
+            <p>
+                I used ChatGPT to help organize the HTML structure, explain the assignment requirements, and help generate
+                the image comparison page. I also used Python with Pillow to help create the image variations more efficiently.
+            </p>
+
+            <p>
+                The biggest challenge was managing all the different image versions and making sure the filenames stayed
+                organized. I also had some trouble with image conversion and terminal commands, but I learned more about
+                image formats, proportions, and why proper resizing matters on the web.
+            </p>
+        </section>
+    </main>
+
+    <div data-include="components/footer.html"></div>
+
+    <script src="https://divonbriesen.github.io/teaching/tools/standards-check.js" defer></script>
+    <script src="scripts/include_components.js"></script>
+</body>
+</html>
